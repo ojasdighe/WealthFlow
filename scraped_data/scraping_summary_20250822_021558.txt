@@ -1,0 +1,36 @@
+GOOGLE FINANCE SCRAPING SUMMARY REPORT
+================================================================================
+
+Generated: 2025-08-22 02:15:58
+Total Tickers Processed: 2
+
+
+--------------------------------------------------
+TICKER: NSE:HDFCBANK
+--------------------------------------------------
+Price: ₹1,990.50
+Change: +0.13%
+Percentage Change: +0.17%
+Description Length: 684 characters
+
+Data Completeness:
+- Stock Details: 4 fields
+- Company Stats: 0 fields
+- Income Statement: 8 items
+- Balance Sheet: 8 items
+- Cash Flow: 8 items
+
+--------------------------------------------------
+TICKER: NSE:RELIANCE
+--------------------------------------------------
+Price: ₹1,424.30
+Change: +0.13%
+Percentage Change: +0.17%
+Description Length: 730 characters
+
+Data Completeness:
+- Stock Details: 4 fields
+- Company Stats: 0 fields
+- Income Statement: 8 items
+- Balance Sheet: 8 items
+- Cash Flow: 8 items

@@ -1,0 +1,18 @@
+Google Finance Scraper Summary Report
+========================================
+
+Report Generated: 2025-08-22 12:14:05
+
+Total Tickers Attempted: 1
+Successful Scrapes: 0
+Failed Scrapes: 1
+
+----------------------------------------
+Ticker: NSE:HDFCBANK
+----------------------------------------
+Status: FAILED
+Error: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/finance/quote/HDFCBANK:NSE?hl=en", waiting until "domcontentloaded"
+
+

@@ -1,0 +1,27 @@
+Google Finance Scraper Summary Report
+========================================
+
+Report Generated: 2025-08-22 12:07:21
+
+Total Tickers Attempted: 2
+Successful Scrapes: 1
+Failed Scrapes: 1
+
+----------------------------------------
+Ticker: TSLA
+----------------------------------------
+Status: SUCCESS
+Company: N/A
+Price: 24,947.45
+Charts Captured: 0/5
+Financial Statements Extracted:
+  - Income Statement: 0 items
+  - Balance Sheet: 0 items
+  - Cash Flow Statement: 0 items
+
+----------------------------------------
+Ticker: NSE:TCS
+----------------------------------------
+Status: FAILED
+Error: name 'v' is not defined
+

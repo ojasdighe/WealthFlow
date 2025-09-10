@@ -1,0 +1,15 @@
+Google Finance Scraper Summary Report
+========================================
+
+Report Generated: 2025-09-03 15:21:53
+
+Total Tickers Attempted: 1
+Successful Scrapes: 0
+Failed Scrapes: 1
+
+----------------------------------------
+Ticker: NSE:HDFCBANK
+----------------------------------------
+Status: FAILED
+Error: name 'v' is not defined
+

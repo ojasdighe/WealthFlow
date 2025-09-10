@@ -1,0 +1,72 @@
+[
+  {
+    "ticker": "TSLA",
+    "scrape_timestamp": "2025-08-22 12:03:17",
+    "stock_details": {
+      "ticker": "TSLA",
+      "scrape_timestamp": "2025-08-22 11:59:58",
+      "current_price": "24,947.45",
+      "price_change": "-0.54%",
+      "percentage_change": "-0.53%",
+      "market_status": "-136.30"
+    },
+    "charts": {
+      "1D": {
+        "ticker": "TSLA",
+        "time_period": "1D",
+        "capture_timestamp": "2025-08-22 12:00:21",
+        "chart_saved": false,
+        "chart_path": null,
+        "error": "Chart element not found"
+      },
+      "1M": {
+        "ticker": "TSLA",
+        "time_period": "1M",
+        "capture_timestamp": "2025-08-22 12:00:55",
+        "chart_saved": false,
+        "chart_path": null,
+        "error": "Chart element not found"
+      },
+      "6M": {
+        "ticker": "TSLA",
+        "time_period": "6M",
+        "capture_timestamp": "2025-08-22 12:01:28",
+        "chart_saved": false,
+        "chart_path": null,
+        "error": "Chart element not found"
+      },
+      "1Y": {
+        "ticker": "TSLA",
+        "time_period": "1Y",
+        "capture_timestamp": "2025-08-22 12:02:02",
+        "chart_saved": false,
+        "chart_path": null,
+        "error": "Chart element not found"
+      },
+      "5Y": {
+        "ticker": "TSLA",
+        "time_period": "5Y",
+        "capture_timestamp": "2025-08-22 12:02:35",
+        "chart_saved": false,
+        "chart_path": null,
+        "error": "Chart element not found"
+      }
+    },
+    "company_description": "N/A",
+    "company_stats": {},
+    "income_statement": {
+      "error": "Could not access Income Statement tab"
+    },
+    "balance_sheet": {
+      "error": "Could not access Balance Sheet tab"
+    },
+    "cash_flow": {
+      "error": "Could not access Cash Flow tab"
+    }
+  },
+  {
+    "ticker": "NSE:TCS",
+    "error": "name 'v' is not defined",
+    "scrape_timestamp": "2025-08-22 12:07:21"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "ticker": "NSE:HDFCBANK",
+    "scrape_timestamp": "2025-08-22 12:13:35",
+    "stock_details": {
+      "ticker": "NSE:HDFCBANK",
+      "scrape_timestamp": "2025-08-22 12:12:19",
+      "company_name": "HDFC Bank Ltd",
+      "current_price": "₹1,969.60",
+      "price_change": "-0.58%",
+      "percentage_change": "-0.57%",
+      "market_status": "-146.70"
+    },
+    "charts": {
+      "1D": {
+        "ticker": "NSE:HDFCBANK",
+        "time_period": "1D",
+        "capture_timestamp": "2025-08-22 12:12:27",
+        "chart_saved": true,
+        "chart_path": "scraped_data\\charts\\chart_NSE_HDFCBANK_1D_20250822_121235.png",
+        "chart_filename": "chart_NSE_HDFCBANK_1D_20250822_121235.png",
+        "full_page_path": "scraped_data\\charts\\fullpage_NSE_HDFCBANK_1D_20250822_121235.png"
+      },
+      "1M": {
+        "ticker": "NSE:HDFCBANK",
+        "time_period": "1M",
+        "capture_timestamp": "2025-08-22 12:12:39",
+        "chart_saved": true,
+        "chart_path": "scraped_data\\charts\\chart_NSE_HDFCBANK_1M_20250822_121247.png",
+        "chart_filename": "chart_NSE_HDFCBANK_1M_20250822_121247.png",
+        "full_page_path": "scraped_data\\charts\\fullpage_NSE_HDFCBANK_1M_20250822_121247.png"
+      },
+      "6M": {
+        "ticker": "NSE:HDFCBANK",
+        "time_period": "6M",
+        "capture_timestamp": "2025-08-22 12:12:51",
+        "chart_saved": true,
+        "chart_path": "scraped_data\\charts\\chart_NSE_HDFCBANK_6M_20250822_121259.png",
+        "chart_filename": "chart_NSE_HDFCBANK_6M_20250822_121259.png",
+        "full_page_path": "scraped_data\\charts\\fullpage_NSE_HDFCBANK_6M_20250822_121259.png"
+      },
+      "1Y": {
+        "ticker": "NSE:HDFCBANK",
+        "time_period": "1Y",
+        "capture_timestamp": "2025-08-22 12:13:03",
+        "chart_saved": true,
+        "chart_path": "scraped_data\\charts\\chart_NSE_HDFCBANK_1Y_20250822_121312.png",
+        "chart_filename": "chart_NSE_HDFCBANK_1Y_20250822_121312.png",
+        "full_page_path": "scraped_data\\charts\\fullpage_NSE_HDFCBANK_1Y_20250822_121312.png"
+      },
+      "5Y": {
+        "ticker": "NSE:HDFCBANK",
+        "time_period": "5Y",
+        "capture_timestamp": "2025-08-22 12:13:15",
+        "chart_saved": true,
+        "chart_path": "scraped_data\\charts\\chart_NSE_HDFCBANK_5Y_20250822_121324.png",
+        "chart_filename": "chart_NSE_HDFCBANK_5Y_20250822_121324.png",
+        "full_page_path": "scraped_data\\charts\\fullpage_NSE_HDFCBANK_5Y_20250822_121324.png"
+      }
+    },
+    "company_description": "HDFC Bank Limited is an Indian banking and financial services company headquartered in Mumbai. It is India's largest private sector bank by assets and market capitalisation. The Reserve Bank of India has identified the HDFC Bank, State Bank of India, and ICICI Bank as Domestic Systemically Important Banks, which are often referred to as banks that are “too big to fail”. As of April 2024, HDFC Bank has a market capitalization of $147 billion making it the third-largest company on the Indian stock exchanges. In 2023, it was the sixteenth largest employer in India with over 173,000 employees, after its takeover of parent company Housing Development Finance Corporation. Wikipedia",
+    "company_stats": {
+      "inr": "JUN 2025info FISCAL Q1 2026 ENDED 6/30/25. REPORTED ON 7/19/25.",
+      "revenue_the_total_amount_of_income_generated_by_the_sale_of_goods_or_services_related_to_the_companys_primary_operations": "700.33B",
+      "operating_expense_represents_the_total_incurred_expenses_through_normal_operations": "491.83B",
+      "net_income_companys_earnings_for_a_period_net_of_operating_costs_taxes_and_interest": "162.58B",
+      "net_profit_margin_measures_how_much_net_income_or_profit_is_generated_as_a_percentage_of_revenue": "23.21",
+      "earnings_per_share_represents_the_companys_profit_divided_by_the_outstanding_shares_of_its_common_stock": "23.58",
+      "ebitda_earnings_before_interest_taxes_depreciation_and_amortization_is_a_measure_of_a_companys_overall_financial_performance_and_is_used_as_an_alternative_to_net_income_in_some_circumstances": "—",
+      "effective_tax_rate_the_percent_of_their_income_that_a_corporation_pays_in_taxes": "18.03%"
+    },
+    "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.google.com/finance/quote/HDFCBANK:NSE?hl=en\", waiting until \"domcontentloaded\"\n"
+  }
+]
