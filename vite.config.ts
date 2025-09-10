@@ -7,8 +7,7 @@ export default defineConfig({
   optimizeDeps: {
     exclude: ['lucide-react'],
   },
-  proxy: {
-        server: {
+  server: {
     port: 5173,
     proxy: {
       // Proxy all API requests to the FastAPI backend
@@ -33,5 +32,4 @@ export default defineConfig({
   build: {
     outDir: 'dist',
   }
-    },
 });
